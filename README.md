@@ -1,5 +1,4 @@
 <div align="center">
-
 <a href="https://lemomo-ai.github.io/lemo-opuscar/"><img src="docs/readme/cover-en.webp" width="100%" alt="Lemo-Opuscar: the long workbench at night, OPUSCAR set in wood type"></a>
 
 # Lemo-Opuscar
